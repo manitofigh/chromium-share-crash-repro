@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>share repro</title></head>
+<body>
+<button id="b" style="font-size:2rem;padding:2rem 4rem;margin:2rem;">Click</button>
+<script>
+document.getElementById('b').onclick = () => {
+  navigator.share({ url: location.href, title: 'repro' })
+    .catch(e => console.log(e.name, e.message));
+};
+</script>
+</body>
+</html>
